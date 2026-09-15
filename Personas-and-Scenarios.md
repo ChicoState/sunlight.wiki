@@ -6,6 +6,7 @@
 22 year old college student
 
 Chad’s college major is very project focused, he is constantly jumping from project to project and working with different people. To unwind from long working hours on these projects, he likes to play games and scroll through various social media apps on his phone. Despite spending several hours being productive on projects, he feels as though this time spent on his phone is overly unproductive and a waste of his time. Chad’s earliest class in the day is 11 AM but he wants to get up early enough to spend some time in the morning being productive and spending more time on himself as a person rather than scrolling on his phone.
+
 Goals: 
 Reduce how much time he spends on his phone 
 Force himself to get up in the morning so he can be more productive throughout the day.
