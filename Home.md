@@ -8,7 +8,7 @@
 
 * **[!!!Person A name!!!](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
-* **[China S Magat](https://github.com/csmagat/ux-csmagat)** - !!!List of Person C's primary contributions!!!
+* **[China S Magat](https://csmagat.github.io/ux-csmagat/)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
 
