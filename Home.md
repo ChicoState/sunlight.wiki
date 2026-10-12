@@ -6,7 +6,7 @@ Sunlight Before Screentime is an app that blocks access to distracting applicati
 ## UX Team Members
 
 * [Noah Romberg](https://njromberg.github.io/NoahRomberg/)Equal contribution
-* **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
+* **[Matthew Schmidt](https://maelstrom979.github.io/ux-Matthew/)** - Equal Contribution
 * **[China S Magat](https://csmagat.github.io/ux-csmagat/)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
