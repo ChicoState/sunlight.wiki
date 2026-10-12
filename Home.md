@@ -6,7 +6,7 @@
 
 ## UX Team Members
 
-* **[Noah Romberg](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
+* **[Noah Romberg](https://njromberg.github.io/NoahRomberg/)Equal contribution
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
 * **[China S Magat](https://csmagat.github.io/ux-csmagat/)** - !!!List of Person C's primary contributions!!!
 
