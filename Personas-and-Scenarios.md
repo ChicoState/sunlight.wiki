@@ -1,6 +1,6 @@
-**Personas**
+# Personas
 
-<img width="200" height="220" alt="Untitled drawing (1)" src="https://github.com/user-attachments/assets/359a69ce-696e-41d9-b4eb-e09fcdd7076f" />
+![Image of Chad](https://github.com/user-attachments/assets/359a69ce-696e-41d9-b4eb-e09fcdd7076f)
 
 **Chad**
 22 year old college student
@@ -11,7 +11,7 @@ Goals:
 Reduce how much time he spends on his phone 
 Force himself to get up in the morning so he can be more productive throughout the day.
 
-<img width="231" height="212" alt="Untitled drawing (2)" src="https://github.com/user-attachments/assets/c0bc1ad2-a465-4fd9-8689-876bff831ca2" />
+![Image of Maria](https://github.com/user-attachments/assets/c0bc1ad2-a465-4fd9-8689-876bff831ca2)
 
 **Maria**
 40 year old office worker in San Jose, California
@@ -25,7 +25,7 @@ Spend half an hour to an hour, either walking or jogging
 Get in the habit of squeezing in time to go outside even with a busy work schedule
 
 
-**Scenarios**
+# Scenarios
 
 As Chad’s college is nearing finals week, he is in crunch time for all of his projects so he is spending all of his nights staying up late working on several projects at the same time. He has a bad habit of staying up even later on his phone and grabbing his phone first thing in the morning when he wakes up. He wants to get better about these bad habits and start getting to bed sooner and getting up earlier in the morning so that he can be more productive instead of spending several unnecessary hours in bed.
 
