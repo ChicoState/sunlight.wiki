@@ -29,7 +29,12 @@ Competitive analysis revealed an opportunity to release an app that covers all b
 Heuristic evaluation helped determine strong suits and shortcomings:
 - Simplicity in phrasing around downtime and wake up time is important
 - Proper scaling for different user interfaces
-- Free based models to promote app usage 
+- Free based models to promote app usage
+
+Personas and scenarios helped identify different user needs and motivations
+- Reducing excessive screen time and building more productive routines
+- Accommodating different schedules and lifestyles to encourage outdoor activities
+- Providing flexibility in setting goals to help users maintain healthier habits
 
 First round of sketches and diagrams focused around 
 - Workflow of app(Home page, settings page and goal pages)
