@@ -1,7 +1,7 @@
 
 # Sunlight Before Screentime
 
-Sunlight Before Screentime is an app that blocks access to distracting applications, first thing in the morning. It's crucial to get 15 minutes of sunlight within the first hour of waking up. The app will motivate users to do so. 
+Sunlight Before Screentime is an app that blocks access to distracting applications, first thing in the morning. It is crucial to get 15 minutes of sunlight within the first hour of waking up. The app will motivate users to do so. 
 ## UX Team Members
 
 * **[Noah Romberg](https://njromberg.github.io/NoahRomberg/)** - Equal contribution
@@ -39,7 +39,7 @@ Personas and scenarios helped identify different user needs and motivations
 First round of sketches and diagrams focused around 
 - Workflow of app(Home page, settings page and goal pages)
 - Design that is easily digestible without needing much engagement
-- Design that's easy on the eye and promotes usage 
+- Design that is easy on the eye and promotes usage 
 
 
 [Full phase I report](phaseI/)
