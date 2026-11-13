@@ -48,7 +48,20 @@ First round of sketches and diagrams focused around
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+
+- **Informal feedback** revealed opportunities to improve **sunlight detection reliability** and **flexibility in application restrictions**.
+  - Sunlight detection: The application should distinguish natural sunlight from digital screens and accommodate low-light conditions, such as cloudy or foggy weather.
+  - Application restrictions: Users may need access to essential applications while restricting distracting applications, rather than having a complete lockout.
+  - Additional functionality: Suggestions included displaying sunrise times, introducing gradual restrictions, and incorporating rewards and screen-time tracking.
+
+- **Cognitive walkthroughs** identified opportunities to improve **user control, efficiency, and feedback on system status**.
+  - One evaluator recommended adding a search bar to the Blocked Apps page to help users locate applications more efficiently.
+  - Another evaluator raised questions about application restrictions, goal customization, and sleep tracking, indicating areas where interactions require clarification.
+
+- Wireframe revisions focused on **communicating system status and supporting error recovery**.
+  - A dedicated Sunlight Scanner illustrates how users can check for sufficient light.
+  - Success and failure screens communicate scan results and provide users with options to continue or retry.
+  - Back navigation allows users to return to previous screens.
 
 [Full phase II report](phaseII/)
 
