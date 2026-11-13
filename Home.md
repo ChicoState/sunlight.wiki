@@ -6,13 +6,13 @@ Sunlight Before Screentime is an app that blocks access to distracting applicati
 
 * **[Noah Romberg](https://njromberg.github.io/NoahRomberg/)** - Equal contribution
 * **[Matthew Schmidt](https://maelstrom979.github.io/ux-Matthew/)** - competitive analysis, heuristic evaluation, 1 persona, 1 scenario, sketch drafting, Phase 1 report, 2-3 wireframe screens, phase 2 report, help with usability test draft and final protocol
-* **[China S Magat](https://csmagat.github.io/ux-csmagat/)** - Equal Contribution
+* **[China S Magat](https://csmagat.github.io/ux-csmagat/)** - competitive analysis, heuristic evaluation, persona and scenario, divergent sketch, Phase I report, 3 wireframe screens, phase II reports
 
 # User-Centered Design Artifacts
 
 * [Personas and Scenarios](https://github.com/ChicoState/sunlight/wiki/Personas-and-Scenarios)
 * [Sketches and Diagrams](https://github.com/ChicoState/sunlight/wiki/sketches)
-* [Wireframes](#) - Coming Soon
+* [Wireframes](https://github.com/ChicoState/sunlight/wiki/Wireframes)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
