@@ -66,6 +66,8 @@ The quantitative and qualitative data collected throughout the study were consol
 
 ## Findings
 
+The quantitative and qualitative data collected from all six participants were consolidated into a [data collection spreadsheet](https://docs.google.com/spreadsheets/d/1Jf5cVpb-sGwyFD6eRIYUYxGxxy48GulavAUphqx3mEA/edit?usp=sharing).
+
 ### Participant Background
 
 All six participants reported checking their phones within 5 minutes of waking up, with four participants checking their phones within the first minute. In comparison, only three participants reported going outside within 30 minutes of waking up. The remaining three reported going outside over one to two hours after waking up.
@@ -76,25 +78,33 @@ Participants' typical wake-up times ranged from 6:00 AM to 10:59 AM. These respo
 
 ### Quantitative Findings
 
-Although six participants took part in the usability study, only four participant records were fully documented at the time of analysis. The quantitative findings include all documented task results, with the number of responses varying by task. Undocumented responses were excluded from the calculations.
+Participants successfully completed 32 of the 36 task attempts (88.9%). Across all six tasks, the mean ease-of-use rating was 4.39 out of 5, and the mean satisfaction rating was 4.33 out of 5.
 
 | Task | Successful Attempts | Completion Rate | Mean Ease of Use (1-5) | Mean Satisfaction (1-5) |
 | :--- | :--- | :--- | :--- | :--- |
-| Task 1 - Alarm Settings | 5/5 | 100% | 4.40 | 4.40 |
-| Task 2 - Outdoor Motivation | 5/5 | 100% | 4.80 | 4.80 |
-| Task 3 - Blocked Apps | 5/5 | 100% | 5.00 | 4.80 |
-| Task 4 - Goals | 3/4 | 75% | 3.75 | 4.00 |
-| Task 5 - Sleep Log | 4/4 | 100% | 5.00 | 4.25 |
-| Task 6 - Downtime Timer | 1/4 | 25% | 3.00 | 3.50 |
+| Task 1 - Alarm Settings | 6/6 | 100% | 4.50 | 4.33 |
+| Task 2 - Outdoor Motivation | 6/6 | 100% | 4.67 | 4.67 |
+| Task 3 - Blocked Apps | 6/6 | 100% | 5.00 | 4.83 |
+| Task 4 - Goals | 5/6 | 83.3% | 4.17 | 4.33 |
+| Task 5 - Sleep Log | 6/6 | 100% | 4.67 | 4.17 |
+| Task 6 - Downtime Timer | 3/6 | 25% | 3.22 | 3.67 |
+| **Overall** | 32/36 | 88.9% | 4.39 | 4.33 |
 
-Tasks 1, 2, 3, and 5 had the highest completion rates, with all participants with documented results successfully completing these tasks. Tasks 3 and 5 received the highest mean ease-of-use rating of 5.00, while Tasks 2 and 3 received the highest mean satisfaction rating of 4.80.
+Tasks 1, 2, 3, and 5 had the highest completion rates, with all six participants successfully completing each task. Task 3 received the highest mean ease-of-use and satisfaction ratings of 5.00 and 4.83, respectively.
 
-Task 4 had a completion rate of 75%, with three of four participants successfully completing the task. It received a mean ease-of-use rating of 3.75 and a mean satisfaction rating of 4.00.
+Five of six participants successfully completed Task 4, which received a mean ease-of-use rating of 4.17 and a mean satisfaction rating of 4.33.
 
-Task 6 had the lowest completion rate, with only one of four participants successfully completing the task. It also received the lowest mean ease-of-use and satisfaction ratings of 3.00 and 3.50.
+Task 6 had the lowest completion rate, with only three of six participants successfully completing the task. It also received the lowest mean ease-of-use and satisfaction ratings of 3.33 and 3.67.
 
-!!! ------------ ^ Work In Progress: needs adjustment after data spreadsheet is fully filled out - China ^ ------------ !!!
+### Qualitative Findings
 
+Participants generally responded positively to familiar interactions, clear labeling, and simple controls.
+
+- **Alarm Settings and Blocked Apps:** Participants appreciated the familiar alarm controls, minimal navigation, and toggle controls for managing application restrictions. Suggestions included improving time selection controls and adding search or filtering functionality to Blocked Apps.
+- **Goals, Streaks, and Sleep Log:** Participants identified opportunities to improve goal customization, provide clearer context for streak badges, and improve the layout and feedback of the Sleep Log.
+- **Downtime Timer and Sunlight Scanner:** Participants experienced difficulties locating and understanding the process of regaining access to restricted applications. Two participants expressed that the downtime functionality should be more closely associated with Blocked Apps.
+
+Overall, participants responded positively to familiar and straightforward interactions, while difficulties primarily involved feature discoverability, navigation, and clarity of functionality.
 
 ## Conclusions
 
