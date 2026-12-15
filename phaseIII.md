@@ -4,20 +4,63 @@
 !!! Placeholder !!!
 
 ## Methods
+
+### Study Design and Objectives
 The Sunlight Before Screentime Usability Engineering team conducted a formative usability study on December 8th, 2026 (n = 6). The study followed a mixed-methods approach, gathering both quantitative and qualitative data. Participants followed a think-aloud protocol to provide insight into their thought processes, expectations, and difficulties while interacting with the prototype.
 
-The study aimed to assess the discoverability of less salient features and determine whether the application's productivity and wellness features could motivate users to engage with the application, develop healthier screen time habits, and spend more time outdoors.
+The study aimed to assess the discoverability of less salient features and determine whether the application's productivity and wellness features aligned with users' mental models. The team also aimed to identify which features could motivate users to engage with the application, develop healthier screen time habits, and spend more time outdoors.
+
+### Participants and Testing Setup
+
+Prior to conducting the usability tests, the team collaborated on developing an interactive prototype of the Sunlight Before Screentime mobile application using Figma. The team also completed CITI training and prepared a Student Human Subjects Research Practice form, an informed consent form, and a usability testing protocol based on the team's usability test plan.
+
+Participants were recruited from other teams in the Usability Engineering course through a sign-up spreadsheet on December 1st, 2026. The team used convenience sampling without additional participant screening. All six usability tests were conducted in study room 258 at Chico State's Meriam Library. Each of the three UX team members moderated two individual testing sessions, with up to 30 minutes allocated per session.
+
+During each session, participants interacted with the Figma prototype on their resepective moderator's laptop. All three members followed the same usability testing protocol, which consisted of four sections: introduction, background, tasks, and debrief. Moderators documented participants' interactions, ratings, and verbal responses by taking handwritten notes on printed copies of the protocol.
+
+### Introduction and Background
 
 Before beginning each session, participants read and signed an informed consent form. The moderator introduced the study, clarified that the application was being evaluated rather than the participant's personal abilities, and explained the think-aloud procedure. Participants were then asked four background questions to gain insight into their existing screen time habits and morning routines.
 
 | Background Question | Purpose |
-| ----------- | ----------- |
-| How long after waking up do you open your phone? | Understand participants' morning phone usage and the relevance of restricting screen time after waking up
-| How long do you spend on your phone each day? | Understand the participants' daily screen time habits and potential need for screen time management
-| How long after waking up do you go outside? | Understand participants' outdoor habits and the relevance of encouraging morning sunlight exposure
-| What time do you typically wake up? | Understand participants' morning routines and the context in which alarm and sunlight-related features would be used
+| :--- | :--- |
+| How long after waking up do you open your phone? | Understand participants' morning phone usage and the relevance of restricting screen time after waking up. |
+| How long do you spend on your phone each day? | Understand the participants' daily screen time habits and potential need for screen time management. |
+| How long after waking up do you go outside? | Understand participants' outdoor habits and the relevance of encouraging morning sunlight exposure. |
+| What time do you typically wake up? | Understand participants' morning routines and the context in which alarm and sunlight-related features would be used. |
 
-!!! Work In Progress: continuing in the morning - China !!!
+### Usability Tasks
+
+Participants were presented with six scenario-based tasks to evaluate different features of the application. They were instructed to interact with the prototype as they would a functional mobile application. Moderators observed participants' behavior, navigation paths, and verbal responses without guiding them toward the intended interactions.
+
+| Task | Purpose | UX Components Evaluated |
+| :--- | :--- | :--- |
+| 1. Change bedtime and wake-up time. | Determine whether participants can locate the alarm settings and adjust their sleep schedule. | Discoverability, effectiveness, mental models |
+| 2. Set up a way to encourage outdoor activity instead of using social media. | Determine whether participants can identify and configure features intended to encourage outdoor activity and limit screen time. | Discoverability, effectiveness |
+| 3. Restrict entertainment apps while maintaining access to messaging apps. | Evaluate whether participants understand how to manage application restrictions according to their needs. | Discoverability, effectiveness, mental models |
+| 4. Set up a way to encourage waking up on time for two weeks. | Determine whether accessing and configuring goals aligns with participants' expectations. | Discoverability, effectiveness, mental models |
+| 5. Document nine hours of sleep from the previous night. | Evaluate whether participants can locate the sleep log and record their sleep. | Discoverability, effectiveness, mental model |
+| 6. Start the 15-minute downtime timer to regain access to a restricted application. | Determine participants can discover and understand the process of regaining access to blocked applications. | Salience, discoverability, effectiveness |
+
+After each task, the moderator documented whether the participant successfully completed the task to assess effectiveness. Participants were then asked two questions:
+* On a scale from 1 (very difficult) to 5 (very easy), how would you rate the difficulty of completing this task using the prototype and why?
+* On a scale from 1 (very dissatisfied) to 5 (very satisfied), how would you rate the satisfaction of completing this task using the prototype and why?
+
+These questions measured perceived ease of use and satisfaction. Participants' explanations provided qualitative insight into which aspects of the design contributed to their ratings.
+
+### Debrief
+
+Following the six tasks, participants were asked five debrief questions to gather feedback on their overall experience with the prototype. These questions helped identify design strengths, usability issues, and opportunities for improvement.
+
+| Debrief Question | Purpose |
+| :--- | :--- |
+| On a scale from 1 (very unlikely) to 10 (very likely), how likely are you to use this app to get a better grasp of your sleep habits? | Assess participants' willingness to use the application and its perceived usefulness. |
+| What were some of the easy tasks to complete while using the app, and what made them easy? | Identify design elements that contributed to ease of use. |
+| What would you like to see the app do differently? | Identify unmet user needs and opportunities for design improvements. |
+| What was difficult to understand while using the app? | Identify usability issues and interactions that did not align with participants' expectations. |
+| What was your favorite feature of the app? | Identify which features participants valued most and gain insight into potential factors that could motivate engagement. |
+
+The quantitative and qualitative data collected throughout the study were consolidated into a spreadsheet for analysis.
 
 ## Findings
 !!! Placeholder !!!
