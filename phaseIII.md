@@ -63,7 +63,36 @@ Following the six tasks, participants were asked five debrief questions to gathe
 The quantitative and qualitative data collected throughout the study were consolidated into a spreadsheet for analysis.
 
 ## Findings
-!!! Placeholder !!!
+
+### Participant Background
+
+All six participants reported checking their phones within 5 minutes of waking up, with four participants checking their phones within the first minute. In comparison, only three participants reported going outside within 30 minutes of waking up. The remaining three reported going outside over one to two hours after waking up.
+
+Although participants reported accessing their phones shortly after waking up, the background questions did not distinguish between necessary interactions, such as dismissing an alarm, and recreational screen time.
+
+Participants' typical wake-up times ranged from 6:00 AM to 10:59 AM. These responses provided context for evaluating the application's features related to morning routines, screen time management, and sunlight exposure.
+
+### Quantitative Findings
+
+Although six participants took part in the usability study, only four participant records were fully documented at the time of analysis. The quantitative findings include all documented task results, with the number of responses varying by task. Undocumented responses were excluded from the calculations.
+
+| Task | Successful Attempts | Completion Rate | Mean Ease of Use (1-5) | Mean Satisfaction (1-5) |
+| :--- | :--- | :--- | :--- | :--- |
+| Task 1 - Alarm Settings | 5/5 | 100% | 4.40 | 4.40 |
+| Task 2 - Outdoor Motivation | 5/5 | 100% | 4.80 | 4.80 |
+| Task 3 - Blocked Apps | 5/5 | 100% | 5.00 | 4.80 |
+| Task 4 - Goals | 3/4 | 75% | 3.75 | 4.00 |
+| Task 5 - Sleep Log | 4/4 | 100% | 5.00 | 4.25 |
+| Task 6 - Downtime Timer | 1/4 | 25% | 3.00 | 3.50 |
+
+Tasks 1, 2, 3, and 5 had the highest completion rates, with all participants with documented results successfully completing these tasks. Tasks 3 and 5 received the highest mean ease-of-use rating of 5.00, while Tasks 2 and 3 received the highest mean satisfaction rating of 4.80.
+
+Task 4 had a completion rate of 75%, with three of four participants successfully completing the task. It received a mean ease-of-use rating of 3.75 and a mean satisfaction rating of 4.00.
+
+Task 6 had the lowest completion rate, with only one of four participants successfully completing the task. It also received the lowest mean ease-of-use and satisfaction ratings of 3.00 and 3.50.
+
+!!! ------------ ^ Work In Progress: needs adjustment after data spreadsheet is fully filled out - China ^ ------------ !!!
+
 
 ## Conclusions
 !!! Placeholder !!!
