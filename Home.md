@@ -13,7 +13,7 @@ Sunlight Before Screentime is an app that blocks access to distracting applicati
 * [Personas and Scenarios](https://github.com/ChicoState/sunlight/wiki/Personas-and-Scenarios)
 * [Sketches and Diagrams](https://github.com/ChicoState/sunlight/wiki/sketches)
 * [Wireframes](https://github.com/ChicoState/sunlight/wiki/Wireframes)
-* [Prototype](https://www.figma.com/proto/Kp2ufEKSM6P4yd1dae7Pgm/Prototype?node-id=6-2&p=f&t=VsQS3b1qDUlHEIUH-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A2)
+* [Prototype](https://www.figma.com/proto/Kp2ufEKSM6P4yd1dae7Pgm/Prototype?node-id=5-5&t=Y2tumqRpzMnQoi11-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A2)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
