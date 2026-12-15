@@ -1,7 +1,9 @@
 # Phase III: Usability Evaluation
 
 ## Introduction
+
 !!! Placeholder !!!
+
 
 ## Methods
 
@@ -95,7 +97,16 @@ Task 6 had the lowest completion rate, with only one of four participants succes
 
 
 ## Conclusions
+
 !!! Placeholder !!!
 
+
 ## Caveats
-!!! Placeholder !!!
+
+One limitation of the study was participant selection. Participants were recruited from the Usability Engineering course without additional screening. The small sample size (n = 6) and limited participant pool may not accurately represent the application's intended users.
+
+Another limitation was the testing environment. Although Sunlight Before Screentime was designed as a mobile application, participants interacted with the Figma prototype on laptops. Their interactions may differ from how they would interact with the application on a mobile device.
+
+The study evaluated the usability of the prototype rather than its long-term impact on user's habits. Additionally, the background questions did not establish between necessary phone interactions, such as dismissing an alarm, and recreational screen time. Further research would be needed to determine whether the application effectively reduces screen time and encourages users to spend more time outdoors.
+
+!!! ------------ ^ May need to add more, if any. Finalize later - China ^ ------------ !!!
