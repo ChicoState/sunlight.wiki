@@ -18,7 +18,7 @@ Prior to conducting the usability tests, the team collaborated on developing an 
 
 Participants were recruited from other teams in the Usability Engineering course through a sign-up spreadsheet on December 1st, 2026. The team used convenience sampling without additional participant screening. All six usability tests were conducted in study room 258 at Chico State's Meriam Library. Each of the three UX team members moderated two individual testing sessions, with up to 30 minutes allocated per session.
 
-During each session, participants interacted with the Figma prototype on their resepective moderator's laptop. All three members followed the same usability testing protocol, which consisted of four sections: introduction, background, tasks, and debrief. Moderators documented participants' interactions, ratings, and verbal responses by taking handwritten notes on printed copies of the protocol.
+During each session, participants interacted with the Figma prototype on their respective moderator's laptop. All three members followed the same usability testing protocol, which consisted of four sections: introduction, background, tasks, and debrief. Moderators documented participants' interactions, ratings, and verbal responses by taking handwritten notes on printed copies of the protocol.
 
 ### Introduction and Background
 
@@ -41,8 +41,8 @@ Participants were presented with six scenario-based tasks to evaluate different 
 | 2. Set up a way to encourage outdoor activity instead of using social media. | Determine whether participants can identify and configure features intended to encourage outdoor activity and limit screen time. | Discoverability, effectiveness |
 | 3. Restrict entertainment apps while maintaining access to messaging apps. | Evaluate whether participants understand how to manage application restrictions according to their needs. | Discoverability, effectiveness, mental models |
 | 4. Set up a way to encourage waking up on time for two weeks. | Determine whether accessing and configuring goals aligns with participants' expectations. | Discoverability, effectiveness, mental models |
-| 5. Document nine hours of sleep from the previous night. | Evaluate whether participants can locate the sleep log and record their sleep. | Discoverability, effectiveness, mental model |
-| 6. Start the 15-minute downtime timer to regain access to a restricted application. | Determine participants can discover and understand the process of regaining access to blocked applications. | Salience, discoverability, effectiveness |
+| 5. Document nine hours of sleep from the previous night. | Evaluate whether participants can locate the sleep log and record their sleep. | Discoverability, effectiveness, mental models |
+| 6. Start the 15-minute downtime timer to regain access to a restricted application. | Determine whether participants can discover and understand the process of regaining access to blocked applications. | Salience, discoverability, effectiveness |
 
 After each task, the moderator documented whether the participant successfully completed the task to assess effectiveness. Participants were then asked two questions:
 * On a scale from 1 (very difficult) to 5 (very easy), how would you rate the difficulty of completing this task using the prototype and why?
@@ -87,7 +87,7 @@ Participants successfully completed 32 of the 36 task attempts (88.9%). Across a
 | Task 3 - Blocked Apps | 6/6 | 100% | 5.00 | 4.83 |
 | Task 4 - Goals | 5/6 | 83.3% | 4.17 | 4.33 |
 | Task 5 - Sleep Log | 6/6 | 100% | 4.67 | 4.17 |
-| Task 6 - Downtime Timer | 3/6 | 25% | 3.22 | 3.67 |
+| Task 6 - Downtime Timer | 3/6 | 50% | 3.33 | 3.67 |
 | **Overall** | 32/36 | 88.9% | 4.39 | 4.33 |
 
 Tasks 1, 2, 3, and 5 had the highest completion rates, with all six participants successfully completing each task. Task 3 received the highest mean ease-of-use and satisfaction ratings of 5.00 and 4.83, respectively.
@@ -106,17 +106,42 @@ Participants generally responded positively to familiar interactions, clear labe
 
 Overall, participants responded positively to familiar and straightforward interactions, while difficulties primarily involved feature discoverability, navigation, and clarity of functionality.
 
+### Debrief Findings
+
+Participants reported a mean likelihood-of-use rating of 6.33 out of 10, with five of six participants providing a rating of 6 or higher. Blocked Apps was the most frequently selected favorite feature (3/6), followed by Alarm Settings (2/6) and Sunlight Scanner (1/6). Participants expressed interest in features that supported application restrictions and gamification, although existing phone habits and perceived personal need influenced their willingness to use the application.
+
+
 ## Conclusions
 
-!!! Placeholder !!!
+The usability study revealed that participants generally responded positively to familiar interactions, clear labeling, and simple controls. While the prototype demonstrated strong effectiveness across most tasks, the findings identified opportunities to improve feature discoverability, navigation, and feedback on system status.
 
+### Recommended Design Improvements
+
+- **Downtime Timer and Sunlight Scanner:** Task 6 had the lowest completion rate, ease-of-use rating, and satisfaction rating. Two participants also expressed that the downtime functionality should be more closely associated with Blocked Apps. Providing direct access to the downtime timer from Blocked Apps and making the sunlight scanning process more salient could improve discoverability.
+
+- **Goals and Streaks:** Participants experienced difficulties understanding certain menu icons and how streak badges were earned. Providing clearer labels, explanations of badge requirements, and options for custom goals could improve discoverability and user control.
+
+- **Sleep Log:** Although all six participants successfully completed Task 5, participants identified opportunities to improve its layout and feedback. Providing clearer confirmation after recording sleep could help users recognize when their entries have been saved.
+
+- **Alarm Settings and Blocked Apps:** Participant feedback identified opportunities to improve time selection controls and introduce search or filtering functionality. These changes could improve efficiency without significantly altering the existing interactions.
+
+### Affirmed to Remain As-Is Designs
+
+- **Blocked Apps:** Task 3 achieved a 100% completion rate and received the highest mean ease-of-use and satisfaction ratings of 5.00 and 4.83, respectively. The existing toggle controls and straightforward application list should be retained.
+
+- **Alarm Settings:** All six participants successfully completed Task 1. Participants also appreciated the familiar controls and minimal navigation. The overall structure and familiar interactions of the Alarm Settings feature should be maintained.
+
+- **Sleep Log:** Task 5 achieved a 100% completion rate and a mean ease-of-use rating of 4.67. The basic sleep logging workflow should be retained while addressing the identified concerns with layout and system feedback.
+
+
+## Caveats
 
 ## Caveats
 
 One limitation of the study was participant selection. Participants were recruited from the Usability Engineering course without additional screening. The small sample size (n = 6) and limited participant pool may not accurately represent the application's intended users.
 
-Another limitation was the testing environment. Although Sunlight Before Screentime was designed as a mobile application, participants interacted with the Figma prototype on laptops. Their interactions may differ from how they would interact with the application on a mobile device.
+Another limitation was the testing environment. Although Sunlight Before Screentime was designed as a mobile application, participants interacted with the Figma prototype on laptops. Their interactions may differ from those on a mobile device. Limitations in prototype functionality may have also influenced task completion and participant ratings.
 
-The study evaluated the usability of the prototype rather than its long-term impact on user's habits. Additionally, the background questions did not establish between necessary phone interactions, such as dismissing an alarm, and recreational screen time. Further research would be needed to determine whether the application effectively reduces screen time and encourages users to spend more time outdoors.
+The study measured effectiveness, perceived ease of use, and satisfaction but did not directly measure efficiency through task completion times. Therefore, recommendations intended to improve efficiency would require further evaluation.
 
-!!! ------------ ^ May need to add more, if any. Finalize later - China ^ ------------ !!!
+The study evaluated the usability of the prototype rather than its long-term impact on users' habits. Participants' reported likelihood of using the application does not necessarily reflect actual future use. Additionally, the background questions did not distinguish between necessary phone interactions, such as dismissing an alarm, and recreational screen time. Further research would be needed to determine whether the application effectively reduces screen time and encourages users to spend more time outdoors.
