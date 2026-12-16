@@ -2,7 +2,10 @@
 
 ## Introduction
 
-!!! Placeholder !!!
+Phase three's main focus surrounds the development of a Usability test That would furthermore give us a better understanding of our app. We would further take that data to then make adjustments to parts of the app that seem difficult to understand or could be adapted to be more efficient for the user. 
+
+Participants in the test were given multiple tasks to complete, These in which an average user might encounter while using our app. The goal was to evaluate any hiccups or possible design flaws that challenged the user in completing the tasks given. We also wanted to evaluate the satisfaction of completing tasks, so the process could be improved. 
+
 
 
 ## Methods
