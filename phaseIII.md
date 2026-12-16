@@ -136,8 +136,6 @@ The usability study revealed that participants generally responded positively to
 
 ## Caveats
 
-## Caveats
-
 One limitation of the study was participant selection. Participants were recruited from the Usability Engineering course without additional screening. The small sample size (n = 6) and limited participant pool may not accurately represent the application's intended users.
 
 Another limitation was the testing environment. Although Sunlight Before Screentime was designed as a mobile application, participants interacted with the Figma prototype on laptops. Their interactions may differ from those on a mobile device. Limitations in prototype functionality may have also influenced task completion and participant ratings.
