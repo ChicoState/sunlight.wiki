@@ -4,8 +4,9 @@
 Sunlight Before Screentime is an app that blocks access to distracting applications, first thing in the morning. It is crucial to get 15 minutes of sunlight within the first hour of waking up. The app will motivate users to do so. 
 ## UX Team Members
 
-* **[Noah Romberg](https://njromberg.github.io/NoahRomberg/)** - Main app designer, competitive analysis, heuristic evaluation, sketch drafting, Phase 1 report, 2-3 wireframe screens, phase 2 report, help with usability test draft, final protocol, prototype, IRB, user tests, phase III report
-* **[Matthew Schmidt](https://maelstrom979.github.io/ux-Matthew/)** - competitive analysis, heuristic evaluation, 1 persona, 1 scenario, sketch drafting, Phase 1 report, 2-3 wireframe screens, phase 2 report, help with usability test draft and final protocol
+* **[Noah Romberg](https://njromberg.github.io/NoahRomberg/)** - Main app designer, competitive analysis, heuristic evaluation, sketch drafting, Phase 1 report, 2-3 wireframe screens, phase 2 report, help with usability test draft, final protocol, prototype, IRB, user tests, phase 3 report
+* **[Matthew Schmidt](https://maelstrom979.github.io/ux-Matthew/)** - competitive analysis, heuristic evaluation, 1 persona, 1 scenario, sketch drafting, Phase 1 report, 2-3 wireframe screens, phase 2 report, help with usability test draft and final protocol, prototype, IRB, user tests, phase 3 report
+
 * **[China S Magat](https://csmagat.github.io/ux-csmagat/)** - competitive analysis, heuristic evaluation, persona and scenario, divergent sketch, Phase I report, 3 wireframe screens, phase II reports, prototype, IRB, user tests, phase III report
 
 # User-Centered Design Artifacts
@@ -80,5 +81,8 @@ First round of sketches and diagrams focused around
 * **Usability test runs helped identify caveats in the design, as well as features that were salient.**
   * A new approach for setting the alarms, whether be a better scroll or manual input.
   * Blocked apps UI is smooth and satisfying.
+  * Participants successfully completed 32 of 36 task attempts (88.9%).
+  * The downtime timer presented the greatest difficulty, with only three of six participants successfully completing the task.
+  * The familiar Alarm Settings interactions and existing Blocked Apps toggle controls should remain as-is.
 
 [Full phase III report](phaseIII/)
