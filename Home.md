@@ -71,17 +71,20 @@ First round of sketches and diagrams focused around
 
 **Sample runs of our Usability test identified workflow issues with button navigation.**
 
- -Blocked apps:Toggle feature was inactive, which made the task hard to complete. 
+ -Blocked apps:Toggle feature was inactive, which made the task hard to complete.
+ 
  -Settings and backspace navigation didn’t work as needed. 
 
 **Figma Prototype touch up.**
 
  -Wanted to elevate the design for the consumer, fixed layout, colour scheme and placement of buttons. 
+
  -Play through of our usability test to find any bugs or inconsistencies with the UI. 
 
 **Usability test runs helped identify caveats in the design, as well as features that were salient.**
 
  -A new approach for setting the alarms, whether be a better scroll or manual input. 
+
  -Blocked apps UI is smooth and satisfying.
 
 [Full phase III report](phaseIII/)
